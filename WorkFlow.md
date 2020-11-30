@@ -1,5 +1,3 @@
-# Workflow
-
 ## Protected branches: develop and master
 
 The main idea is to keep the `master` branch clean and functional, even if not completely up to date. No commits are made to `master` and pull requests should only be made from the `develop` branch. This branch is protected and needs 2 reviewers before a merge can be made.
